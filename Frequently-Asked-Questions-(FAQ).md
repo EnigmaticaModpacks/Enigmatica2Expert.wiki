@@ -9,7 +9,11 @@ We'd suggest looking at the update changelogs should there be anything else you 
 
 ### What do I have to do in order to update my server?
 
-Please look at the changelog to see what files you're going to have to move around as this can change from update-update.
+
+    Make a backup of your server folder.
+    Remove the config, mods and scripts folders. If you've made custom configurations and/or mod changes, make sure these are reapplied after the last step.
+    Extract the zip into your server folder.
+
 
 ### When I press U on X block it crashes my game?
 
