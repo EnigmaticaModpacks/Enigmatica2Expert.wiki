@@ -8,13 +8,8 @@
 1. XNet is both cheap and powerful.
 1. Always craft extras.
 1. Beware of your nutrition. (Hotkey N)
-1. The difficulty increases the further you are from spawn.
-1. The difficulty increases whenever you sleep.
 1. To loot a dragon, right-click it with an empty hand.
 1. Thermal Expansion machines may need upgrades in order to craft certain recipes.
-1. OP: The command "/bq_admin default load" reloads the questbook. It will not alter your progress.
-1. OP: The command "/bqs_loot default load" reloads the available loot from Loot Chests.
-1. OP: You can restore a player's inventory after death with the command "/tmg_restore PlayerName latest". You can also cycle through different deaths with the Tab key.
 1. Seemingly random debuffs can stem from a bad diet.
 1. Keep your item cables short. Not only does it speed up the overall transfer, it is also easier on the server.
 1. Some items have JEI descriptions explaining how to obtain them.
@@ -34,7 +29,7 @@
 1. Astral Sorcery can allow for easy Kekimurus automation.
 1. Slime Boots are easy to get early game, and will save your life.
 1. Dragon Lairs often have chests with materials that can allow you to progress quickly, but don't stick around too long!
-1. Mob Spawners can be moved by using a drop of evil on them, or by carrying them. (Right-shift + Click by default)
+1. Mob Spawners can be moved by using a drop of evil on them, or by carrying them. (Right-shift + Right Click by default)
 1. The Impulsion Wand can be used for an interesting and cinematic Wither Battle.
 1. Starlight Transmutation gives you access to End Stone without ever going to The End.
 1. If you hear a dragon roar underground, turn on subtitles to better tell the direction it came from.
@@ -50,7 +45,11 @@
 1. Go into the Twilight Forest early, or prepare strong Weapons and Armor. It's surface is safe, but points of interest have a lot of enemies.
 1. Horologium is an easy to miss dim constellation, be sure to attune yourself and check the sky with the Telescope every night as it only appears every 36 days.
 1. Cyclic Scaffolding is great for building. Sneak-clicking places it on opposite face of the block you clicked. Comes in three varieties: one decays into nothing quickly, one breaks all connected scaffolds when one is broken, and the third one can be replaced with blocks by right-clicking.
-1. The RFTools Storage Scanner can make early game crafting a lot easier.
 1. You can use IC2 transformers to throttle the EU/t machines receive. This is useful for machines such as the Matter Fabricator which doesn't have an effective limit.
 1. Mystical Agriculture plants have a 5% chance of dropping 2 seeds when harvested with left click.
 1. There are many different valid fuels for the Tinkers' Construct smeltery, all with different attributes.
+
+Server Moderator tips  
+1. OP: The command "/bq_admin default load" reloads the questbook. It will not alter your progress.
+1. OP: The command "/bqs_loot default load" reloads the available loot from Loot Chests.
+1. OP: You can restore a player's inventory after death with the command "/tmg_restore PlayerName latest". You can also cycle through different deaths with the Tab key.
