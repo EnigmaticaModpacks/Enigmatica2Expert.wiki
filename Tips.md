@@ -42,7 +42,7 @@
 1. Astral Sorcery Rituals (and linked Ritual Anchors) act as Chunkloaders.
 1. There are a lot of ways to get flight-without-flight in the pack. Think outside the box.
 1. Prepare lots of space for Blood Magic Altars.
-1. Go into the Twilight Forest early, or prepare strong Weapons and Armor. It's surface is safe, but points of interest have a lot of enemies.
+1. Go into the Twilight Forest early, and prepare strong Weapons and Armor. It's surface is safe, but points of interest have a lot of enemies.
 1. Horologium is an easy to miss dim constellation, be sure to attune yourself and check the sky with the Telescope every night as it only appears every 36 days.
 1. Cyclic Scaffolding is great for building. Sneak-clicking places it on opposite face of the block you clicked. Comes in three varieties: one decays into nothing quickly, one breaks all connected scaffolds when one is broken, and the third one can be replaced with blocks by right-clicking.
 1. You can use IC2 transformers to throttle the EU/t machines receive. This is useful for machines such as the Matter Fabricator which doesn't have an effective limit.
